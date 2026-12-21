@@ -1,6 +1,6 @@
 # Dual Deck — DIY Android USB MIDI DJ Controller
 
-**Don't just download a DJ controller. Build your own!**
+**Don't just buy a DJ controller. Build your own!**
 
 Dual Deck is a touchscreen USB MIDI DJ controller designed to give older Android tablets and smartphones a second life as dedicated DJ controllers.
 
