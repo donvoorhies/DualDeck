@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dual Deck: DIY Android USB MIDI DJ controller</title>
+<meta name="description" content="Turn an older Android tablet or phone into a two-channel USB MIDI DJ controller for Mixxx.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#e6e9ee;--panel:#f8f9fb;--ink:#17202e;--line:#b9c1ce;--a:#1763c6;--b:#b84a00}
+@media (prefers-color-scheme:dark){:root{--bg:#171d28;--panel:#212938;--ink:#e8edf5;--line:#3d485d;--a:#66adff;--b:#ff9a4d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 Barlow,system-ui,sans-serif}
+main,footer{max-width:58rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0 0 .6rem}
+h1{font-size:clamp(4rem,14vw,8rem)}
+h2{font-size:2.2rem}h3{font-size:1.5rem}
+header{padding:4rem 0 2rem}
+header p{font-size:1.3rem;max-width:36rem}
+a{color:var(--a)}
+a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--ink);border-radius:4px;color:var(--ink);font-weight:600;text-decoration:none;margin:0 .5rem .5rem 0}
+.btn.main{background:var(--ink);color:var(--bg)}
+figure{margin:0}img{display:block;width:100%;height:auto;border-radius:8px}figcaption{padding-top:.5rem;font-size:.95rem}
+section{padding-top:3.5rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+li{margin-bottom:.35rem}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.6rem .4rem;border-bottom:1px solid var(--line);vertical-align:top}
+footer{margin-top:4rem;padding-bottom:3rem;font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Dual Deck</h1>
+  <p>Don’t just download a DJ controller. Build your own! Give an older Android tablet or phone a second life as a USB MIDI DJ controller.</p>
+  <a class="btn main" href="#downloads">Get version 0.3.0</a>
+  <a class="btn" href="https://github.com/donvoorhies/DualDeck">View on GitHub</a>
+</header>
+
+<figure><img src="images/mixer.jpg" alt="Dual Deck mixer screen on an Android tablet, with EQ knobs for two channels, three faders and a crossfader"><figcaption>Mixer view</figcaption></figure>
+
+<section>
+  <h2>See it running</h2>
+  <div class="cols">
+    <figure><img src="images/decks.jpg" alt="Decks screen with two jog wheels in CDJ mode"><figcaption>Decks view with jog wheels</figcaption></figure>
+    <figure><img src="images/tablet.jpg" alt="Tablet running Dual Deck, connected by USB cable and lying next to a computer keyboard"><figcaption>Connected over USB</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>What’s on the deck</h2>
+  <div class="cols">
+    <ul>
+      <li>Two-channel mixer with channel faders, master fader and crossfader</li>
+      <li>Gain, three-band EQ, filter and EQ kill switches</li>
+      <li>PFL monitoring</li>
+      <li>Play/Pause, Sync and Nudge</li>
+    </ul>
+    <ul>
+      <li>Independent jog wheels with CDJ and Vinyl modes</li>
+      <li>Built-in USB MIDI diagnostics</li>
+      <li>Landscape layouts for tablets and phones</li>
+      <li>No network connection or third-party controller software needed</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Two ways to build it</h2>
+  <div class="cols">
+    <div><h3>Use the source code</h3><p>Download the React Native project and Mixxx mappings, then follow the <a href="DualDeck-Terminal-Cookbook-v0.3.0.pdf">Terminal Cookbook</a>.</p></div>
+    <div><h3>Recreate it with AI</h3><p>Give the <a href="DualDeck-DIY-Build-Prompt-v0.3.0.pdf">DIY Build Prompt</a> to an AI coding assistant to rebuild the app or make your own variant.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Getting started</h2>
+  <ol>
+    <li>Download the latest source code and Mixxx mappings.</li>
+    <li>Build and install the app using the Terminal Cookbook.</li>
+    <li>Connect the Android device to your computer with a data-capable USB cable.</li>
+    <li>Select MIDI mode in Android’s USB settings.</li>
+    <li>Configure Dual Deck and enable its controller mapping in Mixxx.</li>
+    <li>Start mixing!</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Compatibility</h2>
+  <p>Version 0.3.0 was tested on a Lenovo Tab M10 HD (Android 10) with Mixxx on Ubuntu MATE 26.04, Omarchy (Arch Linux) and Windows 11.</p>
+  <p>The app targets Android 7.0 (API 24) and newer, and the device must support USB peripheral MIDI. Not every version or device is guaranteed to work.</p>
+</section>
+
+<section id="downloads">
+  <h2>Downloads</h2>
+  <table>
+    <tr><th>Version</th><th>Source code</th><th>Mixxx mapping</th></tr>
+    <tr><td>0.3.0 (latest)</td><td><a href="DualDeck_v0.3.0_source.zip">Source ZIP</a></td><td><a href="DualDeck_Mixxx_0.3.0.zip">Mapping ZIP</a></td></tr>
+    <tr><td>0.2.0</td><td><a href="DualDeck_v0.2.0_source.zip">Source ZIP</a></td><td><a href="DualDeck_Mixxx_0.2.0.zip">Mapping ZIP</a></td></tr>
+    <tr><td>0.1.0 (first MVP)</td><td><a href="DualDeck_v0.1.0_source.zip">Source ZIP</a></td><td><a href="DualDeck-Mixer-Proof.midi.xml" download>Mapping XML</a></td></tr>
+  </table>
+  <p>Guides for 0.3.0: Build Prompt (<a href="DualDeck-DIY-Build-Prompt-v0.3.0.pdf">PDF</a>, <a href="https://github.com/donvoorhies/DualDeck/blob/HEAD/DualDeck-DIY-Build-Prompt-v0.3.0.md">Markdown</a>) and Terminal Cookbook (<a href="DualDeck-Terminal-Cookbook-v0.3.0.pdf">PDF</a>, <a href="https://github.com/donvoorhies/DualDeck/blob/HEAD/DualDeck-Terminal-Cookbook-v0.3.0.md">Markdown</a>).</p>
+  <p>The development APK signing setup is for local testing, not for distributing builds publicly.</p>
+</section>
+</main>
+
+<footer>
+  <p>Conceived, designed and physically validated by Don W. Voorhies. Developed with OpenAI’s ChatGPT through an iterative, human-directed process.</p>
+  <p>Code: <a href="https://github.com/donvoorhies/DualDeck/blob/HEAD/LICENSE">GPL v3</a>. Documentation: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Third-party components keep their own licences.</p>
+  <p>Provided as is, without warranty, to the extent permitted by law. Independent builds from the DIY prompt may differ from the original; you are responsible for reviewing and testing your own. Not affiliated with or endorsed by OpenAI, Mixxx or Ableton.</p>
+</footer>
+</body>
+</html>
