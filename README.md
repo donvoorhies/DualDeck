@@ -28,6 +28,7 @@ user acceptance testing.
 
 **v0.1.0 — Initial MVP**
 - [Source Code](DualDeck_v0.1.0_source.zip)
+- [Initial Mixxx Controller Mapping](DualDeck-Mixer-Proof.midi.xml)
 
 Each Mixxx mapping package contains the matching XML and
 JavaScript files required for controller integration.
